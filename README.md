@@ -4,5 +4,5 @@ Bu depoda öğrenme sürecimde edindiğim kavramları ve pratikleri kısa notlar
 
 ## Notlar
 
-|Tarih|Konu|
-|06.12.2026|Github öğrenme notları|
+| Tarih | Konu | Not dosyası |
+|---|---|---|

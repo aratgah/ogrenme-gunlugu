@@ -5,4 +5,4 @@ Bu depoda öğrenme sürecimde edindiğim kavramları ve pratikleri kısa notlar
 ## Notlar
 
 | Tarih | Konu | Not dosyası |
-|---|---|---|
+|06.12.2026|Git-github öğreticisi||

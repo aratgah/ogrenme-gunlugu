@@ -1,0 +1,21 @@
+# Git, GitHub ve Temel Komutlar
+
+## Nerede karşılaştım?
+Bilgisayar Mühendisliği dersleri kapsamında projelerde değişiklik takibi yaparken, terminal komutlarını kullanırken ve öğrenme günlüğü oluştururken bu kavramlarla karşılaştım.
+
+## Ne öğrendim?
+Git'in bilgisayarda çalışan ve projedeki dosya değişikliklerinin geçmişini çevrimdışı da takip edebilen bir sürüm kontrol sistemi olduğunu; GitHub'ın ise depoları bulutta tutan, ekip çalışmasını ve Pull Request süreçlerini sağlayan platform olduğunu öğrendim. 
+Ayrıca dalların (branch) değişiklikleri ana daldan ayrı geliştirmeye, commit'lerin mevcut durumu kaydetmeye, issue'ların yapılacak işleri takip etmeye ve PR'ların değişiklikleri ana dala (main) birleştirmeye yaradığını; `pwd`, `ls`, `cd` ve `git status` gibi komutların ise dizin ve depo durumunu kontrol etmeyi sağladığını kavradım.
+
+## Örnek
+pwd
+ls
+cd ogrenme-gunlugu
+git status
+git branch git-github-notlari
+git checkout git-github-notlari
+git add .
+git commit -m "Git ve GitHub notlari eklendi"
+
+## Kaynak
+[GitHub Dokümantasyonu](https://docs.github.com/en)
